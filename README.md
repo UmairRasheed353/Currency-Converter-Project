@@ -5,6 +5,8 @@
 The project allows users to enter an amount, select two currencies, and get the latest exchange rate through an online exchange-rate API.
 
 ---
+<img width="955" height="539" alt="image" src="https://github.com/user-attachments/assets/c28ea97d-3186-4bfa-8b44-848635344616" />
+
 
 ## ✨ Features
 
