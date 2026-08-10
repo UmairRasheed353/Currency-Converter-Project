@@ -1,181 +1,217 @@
-💱 Currency Converter
+# 💱 Currency Converter
 
-A simple, clean, and responsive Currency Converter built with HTML, CSS, and JavaScript.The project allows users to enter an amount, select two currencies, and get the latest exchange rate through an online exchange-rate API.
+> A simple, clean, and responsive **Currency Converter** built with **HTML, CSS, and JavaScript**.
 
-<img width="955" height="539" alt="image" src="https://github.com/user-attachments/assets/05feeac1-23a4-4502-b30c-d1be99c7b78a" />
+The project allows users to enter an amount, select two currencies, and get the latest exchange rate through an online exchange-rate API.
 
+---
 
-✨ Features
+## ✨ Features
 
-💰 Enter any amount to convert
+* 💰 Enter any amount to convert
+* 🌍 Supports a large list of currency codes
+* 🔄 Select **From** and **To** currencies
+* 🚩 Automatically updates currency flags
+* 📡 Fetches exchange rates from the **Frankfurter API**
+* ⚡ Calculates the converted amount instantly
+* 🔁 Automatically loads the exchange rate when the page opens
+* 🎨 Clean and modern user interface
+* 📱 Simple and easy-to-use layout
 
-🌍 Supports a large list of currency codes
+---
 
-🔄 Select From and To currencies
+## 🛠️ Technologies Used
 
-🚩 Automatically updates currency flags
+| Technology             | Purpose                                  |
+| ---------------------- | ---------------------------------------- |
+| 🌐 **HTML5**           | Project structure and interface          |
+| 🎨 **CSS3**            | Styling, layout, background, and buttons |
+| ⚡ **JavaScript**       | Application logic and API integration    |
+| 📡 **Frankfurter API** | Exchange-rate data                       |
+| 🚩 **Flags API**       | Currency flag images                     |
+| ⭐ **Font Awesome**     | Swap/arrow icon                          |
 
-📡 Fetches exchange rates from the Frankfurter API
+---
 
-⚡ Calculates the converted amount instantly
+## 📂 Project Structure
 
-🔁 Automatically loads the exchange rate when the page opens
-
-🎨 Clean and modern user interface
-
-📱 Simple and easy-to-use layout
-
-🛠️ Technologies Used
-
-HTML5 — Project structure and interface
-
-CSS3 — Styling, layout, background, buttons, and responsive visual design
-
-JavaScript (ES6+) — Application logic and API integration
-
-Frankfurter API — Exchange-rate data
-
-Flags API — Currency flag images
-
-Font Awesome — Swap/arrow icon
-
-📂 Project Structure
-
+```text
 Currency-Converter/
 │
-├── index.html
-├── style.css
-├── app.js
-├── code.js
-├── background_image.png
-└── README.md
+├── 📄 index.html
+├── 🎨 style.css
+├── ⚡ app.js
+├── 📋 code.js
+├── 🖼️ background_image.png
+└── 📖 README.md
+```
 
-⚙️ How It Works
+---
 
-The user enters an amount.
+## ⚙️ How It Works
 
-The currency dropdowns are populated using the currency list in code.js.
+### 1️⃣ Enter Amount
 
-USD is selected as the default From currency.
+The user enters the amount they want to convert.
 
-PKR is selected as the default To currency.
+### 2️⃣ Select Currencies
 
-When a currency is changed, its flag is updated automatically.
+The user selects:
 
-When the user clicks Get Exchange Rate, JavaScript sends a request to the Frankfurter API.
+* **From Currency**
+* **To Currency**
 
-The API returns the current exchange rate.
+USD is selected as the default **From** currency and PKR as the default **To** currency.
 
-The entered amount is multiplied by the exchange rate.
+### 3️⃣ Currency Flags
 
-The converted result is displayed in the message area.
+When the selected currency changes, its corresponding flag is automatically updated.
 
-🔌 API
+### 4️⃣ Get Exchange Rate
 
-This project uses the Frankfurter API to retrieve exchange rates.
+When the user clicks **Get Exchange Rate**, JavaScript sends a request to the **Frankfurter API**.
 
-The JavaScript creates an API request using the selected source and target currencies.
+### 5️⃣ Calculate Result
 
-Example:
+The API returns the exchange rate, and JavaScript calculates the final converted amount.
 
+### 6️⃣ Display Result
+
+The converted amount is displayed on the screen.
+
+---
+
+## 🔌 API Integration
+
+This project uses the **Frankfurter API** to retrieve exchange rates.
+
+### API Example
+
+```text
 https://api.frankfurter.dev/v2/rate/usd/pkr
+```
 
-Exchange rates are retrieved dynamically, so the displayed value can change over time.
+The exchange rate is retrieved dynamically, so the displayed value can change over time.
 
-🚩 Currency Flags
+---
 
-Currency flags are loaded dynamically using the Flags API.
+## 🚩 Currency Flags
 
-When the user changes a currency, JavaScript finds its country code from code.js and updates the flag automatically.
+Currency flags are loaded dynamically using the **Flags API**.
 
-🧠 JavaScript Logic
+When the user changes a currency:
 
-The main JavaScript functionality includes:
+```text
+Currency Code
+      ↓
+Country Code
+      ↓
+Flags API
+      ↓
+Updated Flag
+```
 
-Creating currency options dynamically
+JavaScript finds the corresponding country code from `code.js` and updates the flag automatically.
 
-Setting default currencies
+---
 
-Updating currency flags
+## 🧠 JavaScript Functionality
 
-Validating the entered amount
+The JavaScript code handles:
 
-Fetching exchange-rate data
+* 🔹 Creating currency options dynamically
+* 🔹 Setting default currencies
+* 🔹 Updating currency flags
+* 🔹 Validating the entered amount
+* 🔹 Fetching exchange-rate data
+* 🔹 Calculating the final converted amount
+* 🔹 Updating the result on the page
+* 🔹 Loading the exchange rate automatically
 
-Calculating the final converted amount
+---
 
-Updating the result on the page
+## ▶️ How to Run
 
-Loading the exchange rate automatically when the page starts
+### 💻 Option 1 — Open Directly
 
-▶️ How to Run
+1. Download or clone this repository.
+2. Keep all project files in the same folder.
+3. Open `index.html` in your browser.
+4. Enter an amount.
+5. Select the currencies.
+6. Click **Get Exchange Rate**.
 
-Option 1 — Open Directly
+---
 
-Download or clone this repository.
+### 🧑‍💻 Option 2 — Run in VS Code
 
-Keep all project files in the same folder.
+1. Open the project folder in **Visual Studio Code**.
+2. Make sure these files are present:
 
-Open index.html in your browser.
+```text
+index.html
+style.css
+app.js
+code.js
+```
 
-Select currencies and enter an amount.
+3. Open `index.html`.
+4. Run the project using your browser or **Live Server**.
+5. Start converting currencies.
 
-Click Get Exchange Rate.
+---
 
-Option 2 — VS Code
+## 📌 Important
 
-Open the project folder in Visual Studio Code.
+> 🌐 An active internet connection is required because the project uses an online API to retrieve exchange-rate data.
 
-Make sure index.html, style.css, app.js, and code.js are in the correct location.
+---
 
-Open index.html.
+## 📚 What I Learned
 
-Run the project using a browser or the Live Server extension.
+Through this project, I practiced:
 
-Use the currency converter.
+* 🧩 DOM Manipulation
+* 🖱️ JavaScript Events
+* 🔎 `querySelector()`
+* 🔎 `querySelectorAll()`
+* 🔄 Loops and Objects
+* 🧮 Functions
+* ⏳ `async/await`
+* 🌐 `fetch()`
+* 📦 JSON API Responses
+* ✅ Input Validation
+* ⚡ Dynamic HTML Elements
+* 📝 Template Literals
+* 📐 CSS Flexbox
+* 🎨 CSS Gradients
+* 🖥️ Basic UI/UX Design
 
-📌 Important
-
-Because the project uses an online API, an active internet connection is required to retrieve exchange-rate data.
-
-
-
-📚 What I Learned
-
-This project demonstrates practical use of:
-
-DOM manipulation
-
-JavaScript events
-
-querySelector() and querySelectorAll()
-
-Loops and objects
-
-Functions
-
-async/await
-
-fetch()
-
-JSON API responses
-
-Input validation
-
-Dynamic HTML elements
-
-Template literals
-
-CSS Flexbox
-
-CSS gradients
-
-Basic UI/UX design
+---
 
 
 
-👨‍💻 Author
 
-Created as a JavaScript practice project to learn DOM manipulation, API integration, and frontend development.
+## 👨‍💻 Author
 
-⭐ If you like this project, consider giving the repository a Star on GitHub!
+Created as a **JavaScript practice project** to learn:
+
+> **DOM Manipulation • API Integration • JavaScript • Frontend Development**
+
+---
+
+## ⭐ Support
+
+If you like this project, consider giving the repository a **⭐ Star** on GitHub!
+
+---
+
+<div align="center">
+
+### 💱 Currency Converter
+
+**Built with ❤️ using HTML, CSS & JavaScript**
+
+⭐ **Star this repository if you found it useful!**
+
+</div>
